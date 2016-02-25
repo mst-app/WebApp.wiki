@@ -9,4 +9,4 @@ https://mst-app.herokuapp.com/
 ![Activity Diagram](http://imageshack.com/a/img922/3480/ZqiJSF.png)
 
 Vision Document:
-https://docs.google.com/document/d/14D4F-uZCOo1J3PCSluJcpbm9iZbSq1LkY4AzfUOdMDs/edit#
+https://docs.google.com/a/csumb.edu/document/d/14D4F-uZCOo1J3PCSluJcpbm9iZbSq1LkY4AzfUOdMDs/edit?usp=sharing
