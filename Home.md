@@ -7,3 +7,6 @@ https://mst-app.herokuapp.com/
 ![Class Diagram](http://imageshack.com/a/img924/4575/y9LAEI.png)
 ![UML Sequence Diagram](http://imageshack.com/a/img923/7355/W20ksx.png)
 ![Activity Diagram](http://imageshack.com/a/img922/3480/ZqiJSF.png)
+
+Vision Document:
+https://docs.google.com/document/d/14D4F-uZCOo1J3PCSluJcpbm9iZbSq1LkY4AzfUOdMDs/edit#
